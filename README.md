@@ -22,9 +22,13 @@ cd test_app
 ```
 2. Install dependencies:
 
+```bash
 npm install
+```
 # or
+```bash
 yarn install
+```
 
 3. Configure environment variables
 
@@ -34,17 +38,23 @@ I uploaded the .env file as stated in the task description, so there is no need 
 
 1. Start database:
 
+```bash
 docker-compose up -d
+```
 
 2. Start NestJS app:
 
+```bash
 npm run start:dev
+```
 
 ## API Documentation
 
 1. Swagger UI is available at:
 
+```bash
 http://localhost:3000/api
+```
 
 You can explore and test all endpoints directly from Swagger, including:
 
