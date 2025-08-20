@@ -8,7 +8,7 @@ This is a NestJS application for managing users, calendars, holidays, and countr
 
 - Node.js v18+  
 - npm or yarn  
-- Docker (optional, if you want to run the app in a container)  
+- Docker (optional, if you want to run the app in a container or run database in docker)  
 
 ---
 
